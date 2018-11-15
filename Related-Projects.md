@@ -1,0 +1,2 @@
+- CapiTainS (http://capitains.org/)
+    - "an informal open-source organization which aims at providing a suite of tools and guidelines for Citable Text APIs standards.
