@@ -1,43 +1,49 @@
 The following are existing standards we intend to follow in developing the THREAD API.
 
-## Basic API design
+## Standards THREAD Will Follow
 
-- REST
+### Basic API design
 
-## XML encoding of texts
+- REST design principles (https://www.restapitutorial.com/)
 
-### Basic Concepts
-- Introduction to XML
+### XML encoding of texts
 
-### Standards
-- TEI (Text Encoding Initiative)
-- TEI EpiDoc
+#### Basic Concepts
 
-## JSON encoding for linked data
+- Introduction to XML (https://www.w3schools.com/xml/xml_whatis.asp)
 
-### Basic Concepts
+#### Standards
+
+- TEI (Text Encoding Initiative) (http://www.tei-c.org/)
+
+### JSON encoding for linked data
+
+#### Basic Concepts
 
 - Introduction to JSON
 - Linked data standards (https://www.w3.org/standards/semanticweb/data)
 
-### Standards
+#### Standards
 - JSON-LD (Javascript Object Notation for Linked Data) (https://json-ld.org/)
-- Dublin Core Vocabulary (http://dublincore.org/documents/)
+- Dublin Core Vocabulary (http://dublincore.org)
 - Hydra Core Vocabulary (http://www.hydra-cg.com/spec/latest/core/)
 - schema.org shared vocabulary (https://schema.org/)
     - with the bibliographic extensions (https://bib.schema.org/)
 
-## URN identifiers for collections and texts
+### URN identifiers for collections and texts
 
 - the CTS standard for URN construction (http://www.homermultitext.org/hmt-doc/cite/cts-urn-overview.html)
 
-## High-level API specifications
+### High-level API specifications
 
 - Hydra (Hypermedia-Driven Web APIs) (http://www.markus-lanthaler.com/hydra/)
 - DTS (Distributed Text Services) (https://distributed-text-services.github.io/specifications/)
+    - working proposal to extend DTS: 
 
-## Other standards and specifications
+## Relevant Standards and Specifications
 
-These proposals and standards are considered significant and suggestive for THREAD's work, but we have not yet committed to adopting them.
+These proposals and standards are considered significant and suggestive for THREAD's work, but we have not (yet) committed to adopting them.
+
+- TEI EpiDoc (https://sourceforge.net/p/epidoc/wiki/Home/)
 - Canonical Text Service (http://cite-architecture.github.io/cts/)
 - CTS Handles specification for URN resolution (https://github.com/rpidproject/cts-handles/blob/master/proposal.md)
