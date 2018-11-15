@@ -1,6 +1,9 @@
 ## Text Collections
 
-This is a list of text collections that can currently be browsed using a DTS-compliant client application
+This is a list of text collections that can currently be browsed using a DTS-compliant client application.
+
+- École des Chartes (http://dev.chartes.psl.eu/api/nautilus/dts)
+- Beta maṣāḥǝft: Manuscripts of Ethiopia and Eritrea (http://betamasaheft.eu/)
 
 ## Applications Providing User Interfaces
 
