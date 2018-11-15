@@ -5,6 +5,7 @@ The following are existing standards we intend to follow in developing the THREA
 ### Basic API design
 
 - REST design principles (https://www.restapitutorial.com/)
+    - Best Practices for Designing a Pragmatic RESTful API (https://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api#restful)
 
 ### XML encoding of texts
 
