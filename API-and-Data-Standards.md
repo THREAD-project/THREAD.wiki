@@ -20,7 +20,7 @@ The following are existing standards we intend to follow in developing the THREA
 
 #### Basic Concepts
 
-- Introduction to JSON
+- Introduction to JSON (https://www.w3schools.com/js/js_json_intro.asp)
 - Linked data standards (https://www.w3.org/standards/semanticweb/data)
 
 #### Standards
