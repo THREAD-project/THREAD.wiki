@@ -1,4 +1,4 @@
-The following are existing standards we intend to follow in developing the THREAD API.
+The following are existing standards we intend to follow in developing the THREAD API. Where appropriate this list also includes links to introductory resources that will help you to understand the basic technologies involved.
 
 ## Standards THREAD Will Follow
 
@@ -25,6 +25,9 @@ The following are existing standards we intend to follow in developing the THREA
 
 #### Standards
 - JSON-LD (Javascript Object Notation for Linked Data) (https://json-ld.org/)
+    - intro video on linked data: https://www.youtube.com/watch?v=4x_xzT5eF5Q
+    - intro video on JSON-LD: https://www.youtube.com/watch?v=vioCbTo3C-4&t=712s
+    - a closer look at JSON-LD markup: https://www.youtube.com/watch?v=UmvWk_TQ30A
 - Dublin Core Vocabulary (http://dublincore.org)
 - Hydra Core Vocabulary (http://www.hydra-cg.com/spec/latest/core/)
 - schema.org shared vocabulary (https://schema.org/)
@@ -37,6 +40,7 @@ The following are existing standards we intend to follow in developing the THREA
 ### High-level API specifications
 
 - Hydra (Hypermedia-Driven Web APIs) (http://www.markus-lanthaler.com/hydra/)
+    - An excellent intro presentation by Markus Lanthaler: https://www.youtube.com/watch?v=tRTD2W4W8G4&t=2125s&list=PLThwDZhkt_VdtMEfLJEeKlYMYrvhk1Y7g&index=2
 - DTS (Distributed Text Services) (https://distributed-text-services.github.io/specifications/)
     - working proposal to extend DTS: 
 
