@@ -43,7 +43,7 @@ The following are existing standards we intend to follow in developing the THREA
 - Hydra (Hypermedia-Driven Web APIs) (http://www.markus-lanthaler.com/hydra/)
     - An excellent intro presentation by Markus Lanthaler: https://www.youtube.com/watch?v=tRTD2W4W8G4
 - DTS (Distributed Text Services) (https://distributed-text-services.github.io/specifications/)
-    - working proposal to extend DTS: 
+    - working proposal to extend DTS: https://github.com/monotasker/specifications
 
 ## Relevant Standards and Specifications
 
