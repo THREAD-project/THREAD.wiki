@@ -40,7 +40,7 @@ The following are existing standards we intend to follow in developing the THREA
 ### High-level API specifications
 
 - Hydra (Hypermedia-Driven Web APIs) (http://www.markus-lanthaler.com/hydra/)
-    - An excellent intro presentation by Markus Lanthaler: https://www.youtube.com/watch?v=tRTD2W4W8G4&t=2125s&list=PLThwDZhkt_VdtMEfLJEeKlYMYrvhk1Y7g&index=2
+    - An excellent intro presentation by Markus Lanthaler: https://www.youtube.com/watch?v=tRTD2W4W8G4&t=2125s
 - DTS (Distributed Text Services) (https://distributed-text-services.github.io/specifications/)
     - working proposal to extend DTS: 
 
