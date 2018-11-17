@@ -1,6 +1,6 @@
 ## What is THREAD?
 
-*THREAD* stands for *Tools for Humanities Research and Editing of Ancient Documents*. This is a collaborative project which brings together interested scholars, designers, and programmers to promote the development of free, reusable, interoperable tools for digital work on ancient texts. 
+*THREAD* stands for *Toolkit for Humanities Research and Editing of Ancient Documents*. This is a collaborative project which brings together interested scholars, designers, and programmers to promote the development of free, reusable, interoperable tools for digital work on ancient texts. 
 
 The name *THREAD* is intended to evoke both connectedness (with texts as woven fabrics and these tools sewing them together), and sequence (with a unified workflow stringing one stage to the next). Although many tools already exist to produce and publish digital editions of texts and mark them up so they can be used as the basis for further research, often the scholars seeking to produce these digital texts are unaware of the tools that are available. Furthermore, such tools tend to be difficult to use together because they were developed for a specific project and therefore lack the flexibility or generality to be used for other texts. The result is that we work in isolated “silos,” wastefully using our limited resources to repeat much work that has already been done.
 
